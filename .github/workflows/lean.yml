@@ -40,7 +40,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         if: steps.guard.outputs.run == 'true'
 
-      - uses: leanprover/lean-action@v1
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # был v1 — канон М-28
         if: steps.guard.outputs.run == 'true'
         with:
           # Сборка + тесты + линт; падает на любом `sorry` при `use-github-cache`
